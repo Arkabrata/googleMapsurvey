@@ -1,0 +1,33 @@
+RQ,Question,Test,Statistic,p-value,n,Effect size,Significant (p<0.05)
+Loyalty,Net Promoter Score,NPS + bootstrap 95% CI,"+45.1 [+28.0, +61.0]",,82,,
+RQ1,Reliability of attribute statements (Q6),Cronbach's alpha,0.924,,80,,
+RQ1,Directions easy to follow vs Satisfaction,Spearman correlation,rho = 0.301,0.0061,82,,Yes
+RQ1,Directions easy to follow vs Intent to continue,Spearman correlation,rho = 0.252,0.0223,82,,Yes
+RQ1,Directions easy to follow vs Recommend (0-10),Spearman correlation,rho = 0.375,0.0005,82,,Yes
+RQ1,Easy to use while travelling vs Satisfaction,Spearman correlation,rho = 0.322,0.0032,82,,Yes
+RQ1,Easy to use while travelling vs Intent to continue,Spearman correlation,rho = 0.248,0.0245,82,,Yes
+RQ1,Easy to use while travelling vs Recommend (0-10),Spearman correlation,rho = 0.374,0.0005,82,,Yes
+RQ1,Traffic info accurate vs Satisfaction,Spearman correlation,rho = 0.244,0.027,82,,Yes
+RQ1,Traffic info accurate vs Intent to continue,Spearman correlation,rho = 0.054,0.6309,82,,No
+RQ1,Traffic info accurate vs Recommend (0-10),Spearman correlation,rho = 0.170,0.1278,82,,No
+RQ1,Opening hours accurate vs Satisfaction,Spearman correlation,rho = 0.189,0.0931,80,,No
+RQ1,Opening hours accurate vs Intent to continue,Spearman correlation,rho = 0.145,0.2005,80,,No
+RQ1,Opening hours accurate vs Recommend (0-10),Spearman correlation,rho = 0.216,0.0544,80,,No
+RQ1,Satisfaction ~ 4 attribute ratings,Multiple linear regression,"R² = 0.100, F = 2.09",0.0909,80,adj. R² = 0.052,No
+RQ2,ETA accuracy: city vs highway vs small towns,Friedman test,χ² = 4.906,0.086,81,Kendall's W = 0.030,No
+RQ2,ETA City vs Highway (post-hoc),Wilcoxon signed-rank (Bonferroni),W = 211.5,0.5338,81,,No
+RQ2,ETA City vs Small towns (post-hoc),Wilcoxon signed-rank (Bonferroni),W = 442.5,0.5303,81,,No
+RQ2,ETA Highway vs Small towns (post-hoc),Wilcoxon signed-rank (Bonferroni),W = 328.0,0.0691,81,,No
+RQ3,Satisfaction by travel mode,Kruskal-Wallis H,H = 6.172,0.0457,82,ε² = 0.076,Yes
+RQ3,Recommend (0-10) by travel mode,Kruskal-Wallis H,H = 6.909,0.0316,82,ε² = 0.085,Yes
+RQ3,Intent to continue by travel mode,Kruskal-Wallis H,H = 7.626,0.0221,82,ε² = 0.094,Yes
+RQ3,Weekly usage hours vs satisfaction,Spearman correlation,rho = -0.044,0.6978,81,,No
+RQ4,Offline maps use × age group,Chi-square test of independence,χ²(2) = 0.671,0.715,78,Cramér's V = 0.093,No
+RQ4,Street View use × age group,Chi-square test of independence,χ²(2) = 5.186,0.0748,78,Cramér's V = 0.258,No
+RQ4,Live View use × age group,Chi-square test of independence,χ²(2) = 1.934,0.3802,78,Cramér's V = 0.157,No
+RQ4,Saved lists use × age group,Chi-square test of independence,χ²(2) = 0.563,0.7545,78,Cramér's V = 0.085,No
+RQ4,Location sharing use × age group,Chi-square test of independence,χ²(2) = 2.973,0.2262,78,Cramér's V = 0.195,No
+RQ4,Lane guidance use × age group,Chi-square test of independence,χ²(2) = 5.540,0.0627,78,Cramér's V = 0.267,No
+RQ5,Recommend (0-10): never vs once+ incorrect route,Mann-Whitney U,U = 914.5,0.0361,81,rank-biserial r = 0.279,Yes
+RQ5,Intent to continue: never vs once+ incorrect route,Mann-Whitney U,U = 959.0,0.0064,81,rank-biserial r = 0.341,Yes
+RQ5,Satisfaction: never vs once+ incorrect route,Mann-Whitney U,U = 917.5,0.0251,81,rank-biserial r = 0.283,Yes
